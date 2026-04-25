@@ -1,0 +1,48 @@
+Student ID,First Name,Last Name,Course Subject,Score (%),Date Taken
+1,Ayomide,Ojo,Data Analysis,42,2026-04-06
+1,Ayomide,Ojo,Mathematics,65,2026-03-31
+1,Ayomide,Ojo,English Language,48,2026-02-04
+1,Ayomide,Ojo,Chemistry,44,2026-01-26
+2,Yetunde,Lawal,Mathematics,54,2026-04-07
+2,Yetunde,Lawal,Biology,67,2026-03-13
+2,Yetunde,Lawal,Chemistry,50,2026-01-29
+2,Yetunde,Lawal,Data Analysis,79,2026-01-28
+3,Lanre,Ilori,Biology,45,2026-03-06
+3,Lanre,Ilori,Chemistry,67,2026-02-13
+3,Lanre,Ilori,Data Analysis,61,2026-02-10
+3,Lanre,Ilori,English Language,58,2026-01-20
+4,Folashade,Jegede,Biology,50,2026-04-11
+4,Folashade,Jegede,English Language,59,2026-03-14
+4,Folashade,Jegede,Data Analysis,54,2026-02-05
+5,Yetunde,Salako,Data Analysis,98,2026-03-17
+5,Yetunde,Salako,English Language,42,2026-02-26
+5,Yetunde,Salako,Mathematics,95,2026-01-10
+5,Yetunde,Salako,Biology,61,2026-01-01
+6,Idowu,Raji,Mathematics,65,2026-04-07
+6,Idowu,Raji,Data Analysis,92,2026-03-09
+7,Temitope,Gbadamosi,Chemistry,50,2026-03-16
+7,Temitope,Gbadamosi,Data Analysis,99,2026-01-26
+8,Idowu,Egbeyemi,Data Analysis,73,2026-02-22
+8,Idowu,Egbeyemi,Chemistry,67,2026-02-21
+8,Idowu,Egbeyemi,Mathematics,41,2026-01-05
+9,Opeyemi,Quadri,Chemistry,60,2026-03-18
+9,Opeyemi,Quadri,Mathematics,64,2026-03-13
+9,Opeyemi,Quadri,Data Analysis,71,2026-02-06
+9,Opeyemi,Quadri,Biology,82,2026-01-27
+10,Bukola,Makinde,Mathematics,50,2026-02-17
+10,Bukola,Makinde,Data Analysis,93,2026-01-16
+11,Funke,Yekini,Biology,49,2026-03-11
+11,Funke,Yekini,Chemistry,55,2026-01-14
+12,Babajide,Gbadamosi,Chemistry,71,2026-04-05
+12,Babajide,Gbadamosi,Biology,78,2026-03-11
+12,Babajide,Gbadamosi,Mathematics,82,2026-02-06
+12,Babajide,Gbadamosi,English Language,65,2026-01-12
+13,Oluwaseun,Ilori,Biology,74,2026-04-08
+13,Oluwaseun,Ilori,Data Analysis,77,2026-03-06
+13,Oluwaseun,Ilori,Chemistry,94,2026-02-17
+13,Oluwaseun,Ilori,Mathematics,71,2026-01-18
+14,Adebayo,Raji,Data Analysis,63,2026-02-07
+14,Adebayo,Raji,Chemistry,41,2026-01-31
+15,Olamide,Makinde,Biology,78,2026-03-20
+15,Olamide,Makinde,Data Analysis,55,2026-01-10
+16,Ajibola,Odeyemi,Data Analysis,50,2026-04-11

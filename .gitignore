@@ -1,0 +1,6 @@
+database/dev_cheatsheet.py
+
+.env
+
+__pycache__/
+*.pyc

@@ -1,0 +1,17 @@
+Student ID,First Name,Last Name,Total Fees (NGN),Fees Paid (NGN),Outstanding Balance (NGN),Status,,,
+1,Ayomide,Ojo," ?250,000.00 "," ?250,000.00 ", ?-   ,CLEARED,,,
+2,Yetunde,Lawal," ?250,000.00 "," ?125,000.00 "," ?125,000.00 ",OWING,,,Total Expected Revenue
+3,Lanre,Ilori," ?150,000.00 ", ?-   ," ?150,000.00 ",OWING,,," ?3,150,000.00 "
+4,Folashade,Jegede," ?250,000.00 ", ?-   ," ?250,000.00 ",OWING,,,
+5,Yetunde,Salako," ?250,000.00 ", ?-   ," ?250,000.00 ",OWING,,,Total Capital Collected
+6,Idowu,Raji," ?200,000.00 "," ?100,000.00 "," ?100,000.00 ",OWING,,," ?1,201,000.00 "
+7,Temitope,Gbadamosi," ?200,000.00 "," ?100,000.00 "," ?100,000.00 ",OWING,,,
+8,Idowu,Egbeyemi," ?150,000.00 ", ?-   ," ?150,000.00 ",OWING,,,Outstanding Arrears (Debt):
+9,Opeyemi,Quadri," ?200,000.00 "," ?100,000.00 "," ?100,000.00 ",OWING,,," ?1,949,000.00 "
+10,Bukola,Makinde," ?200,000.00 ", ?-   ," ?200,000.00 ",OWING,,,
+11,Funke,Yekini," ?200,000.00 "," ?100,000.00 "," ?100,000.00 ",OWING,,,Tuition Collection Rate (%)
+12,Babajide,Gbadamosi," ?150,000.00 "," ?75,000.00 "," ?75,000.00 ",OWING,,,38.13%
+13,Oluwaseun,Ilori," ?250,000.00 ", ?-   ," ?250,000.00 ",OWING,,,
+14,Adebayo,Raji," ?150,000.00 "," ?75,000.00 "," ?75,000.00 ",OWING,,,Total Defaulters
+15,Olamide,Makinde," ?250,000.00 "," ?250,000.00 ", ?-   ,CLEARED,,,14
+16,Ajibola,Odeyemi," ?50,000.00 "," ?26,000.00 "," ?24,000.00 ",OWING,,,
